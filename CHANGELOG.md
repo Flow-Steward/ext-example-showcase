@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.11 - 2026-12-04
+
+- Update the development dependency `cryptography` to 51.0.1.
+
 ## 1.2.10 - 2026-12-02
 
 - Update the development dependency `cryptography` to 51.0.0.

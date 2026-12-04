@@ -4,4 +4,4 @@ iniconfig
 packaging
 pluggy
 PyYAML==6.0.4
-cryptography==51.0.0
+cryptography==51.0.1
