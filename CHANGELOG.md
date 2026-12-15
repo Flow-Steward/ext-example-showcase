@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.12 - 2026-12-15
+
+- Update development PyYAML to 6.0.5.
+
 ## 1.2.11 - 2026-12-04
 
 - Update the development dependency `cryptography` to 51.0.1.
